@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.14](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.13...v7.2.14) (2026-11-30)
+
+
+### Bug Fixes
+
+* pbmm app service fix network permission ([#338](https://github.com/ssc-sp/datahub-resource-modules/issues/338)) ([69b4f48](https://github.com/ssc-sp/datahub-resource-modules/commit/69b4f488317ff1c19d8ea74a30d28ae56055d3d2))
+
 ## [7.2.13](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.12...v7.2.13) (2026-11-30)
 
 
