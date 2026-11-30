@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.13](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.12...v7.2.13) (2026-11-30)
+
+
+### Bug Fixes
+
+* add private dns zone parameter for postgresql module ([#336](https://github.com/ssc-sp/datahub-resource-modules/issues/336)) ([c0eeb85](https://github.com/ssc-sp/datahub-resource-modules/commit/c0eeb85706a7b9ceefaf1838636db436ea0383f8))
+
 ## [7.2.12](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.11...v7.2.12) (2026-11-26)
 
 
