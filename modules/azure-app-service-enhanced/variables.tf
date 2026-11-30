@@ -162,3 +162,6 @@ variable "container_list" {
 variable "container_registry_username" { default = "" }
 variable "container_registry_password" { default = "" }
 variable "subnet_id_app" {}
+variable "subnet_id_pep" {}
+variable "is_dev" { default = false }
+
