@@ -13,6 +13,7 @@ module "azure_app_service_module" {
   resource_name_suffix       = var.app_service_name_suffix
   container_list             = var.container_list
   subnet_id_app              = module.resource_group_module.subnet_id_app
+  subnet_id_pep              = module.resource_group_module.subnet_id_pep
 
   # optional variables
   environment_name   = var.environment_name
@@ -20,6 +21,7 @@ module "azure_app_service_module" {
   az_subscription_id = var.az_subscription_id
   project_cd         = var.project_cd
   project_tags       = module.resource_group_module.project_tags
+  is_dev             = module.resource_group_module.is_dev
 }
 
 output "azure_app_service_module_status" {

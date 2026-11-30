@@ -20,7 +20,7 @@ resource "azurerm_linux_web_app" "datahub_proj_app" {
   service_plan_id               = azurerm_service_plan.datahub_proj_app_service_plan.id
   https_only                    = true
   client_affinity_enabled       = true
-  public_network_access_enabled = false
+  public_network_access_enabled = var.is_dev
   virtual_network_subnet_id     = var.subnet_id_app
 
   app_settings = {
@@ -36,7 +36,8 @@ resource "azurerm_linux_web_app" "datahub_proj_app" {
   }
 
   site_config {
-    always_on = "true" # BELOW: define the images to used for you application
+    always_on              = "true" # BELOW: define the images to used for you application
+    vnet_route_all_enabled = true
 
     application_stack {
       docker_registry_url = var.docker_server_url
