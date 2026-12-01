@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.15](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.14...v7.2.15) (2026-12-01)
+
+
+### Bug Fixes
+
+* remove MANAGE from the Workspace Lead group's Unity Catalog grants ([#340](https://github.com/ssc-sp/datahub-resource-modules/issues/340)) ([a3d3aa6](https://github.com/ssc-sp/datahub-resource-modules/commit/a3d3aa62f90a4ebe54129023b193776e807e0eb6))
+
 ## [7.2.14](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.13...v7.2.14) (2026-11-30)
 
 
