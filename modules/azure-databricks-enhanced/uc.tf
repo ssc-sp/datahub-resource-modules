@@ -101,7 +101,7 @@ resource "databricks_grants" "grants_external_location" {
   external_location = databricks_external_location.datahub_workspace_location.id
   grant {
     principal  = jsondecode(data.http.get_group_lead.response_body).Resources[0].displayName
-    privileges = ["ALL_PRIVILEGES", "MANAGE", "EXTERNAL_USE_LOCATION", "CREATE_EXTERNAL_TABLE"]
+    privileges = ["ALL_PRIVILEGES", "EXTERNAL_USE_LOCATION", "CREATE_EXTERNAL_TABLE"]
   }
   grant {
     principal  = jsondecode(data.http.get_group_user.response_body).Resources[0].displayName
@@ -117,7 +117,7 @@ resource "databricks_grants" "grants_catalog" {
   catalog = data.databricks_catalog.datahub_proj_catalog.id
   grant {
     principal  = jsondecode(data.http.get_group_lead.response_body).Resources[0].displayName
-    privileges = ["ALL_PRIVILEGES", "MANAGE", "USE_CATALOG", "SELECT", "USE_SCHEMA", "MODIFY", "CREATE_TABLE", "CREATE_SCHEMA", "CREATE_FUNCTION", "EXECUTE"]
+    privileges = ["ALL_PRIVILEGES", "USE_CATALOG", "SELECT", "USE_SCHEMA", "MODIFY", "CREATE_TABLE", "CREATE_SCHEMA", "CREATE_FUNCTION", "EXECUTE"]
   }
   grant {
     principal  = jsondecode(data.http.get_group_user.response_body).Resources[0].displayName
