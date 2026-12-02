@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.16](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.15...v7.2.16) (2026-12-02)
+
+
+### Bug Fixes
+
+* default not to create classic cluster ([#342](https://github.com/ssc-sp/datahub-resource-modules/issues/342)) ([667c564](https://github.com/ssc-sp/datahub-resource-modules/commit/667c5641bed9c1835e6aba4bff33292edc8eaeed))
+
 ## [7.2.15](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.14...v7.2.15) (2026-12-01)
 
 
