@@ -30,6 +30,8 @@ data "databricks_spark_version" "dbk_latest_lts_ml_gpu" {
 
 # Serverless cluster profile: "spark.databricks.cluster.profile" : "serverless",
 resource "databricks_cluster" "dbk_proj_cluster" {
+  count = var.precreate_cluster ? 1 : 0
+
   cluster_name            = "main_cluster"
   spark_version           = data.databricks_spark_version.dbk_latest_lts.id
   node_type_id            = "Standard_D4ds_v5"
@@ -51,7 +53,7 @@ resource "databricks_cluster" "dbk_proj_cluster" {
 }
 
 resource "databricks_cluster" "dbk_proj_cluster_ml" {
-  count = var.enable_ml_cluster ? 1 : 0
+  count = var.precreate_cluster && var.enable_ml_cluster ? 1 : 0
 
   cluster_name            = "ml_cluster"
   spark_version           = data.databricks_spark_version.dbk_latest_lts_ml.id
@@ -79,7 +81,7 @@ resource "databricks_cluster" "dbk_proj_cluster_ml" {
 }
 
 resource "databricks_cluster" "dbk_proj_cluster_ml_gpu" {
-  count = var.enable_ml_gpu_cluster ? 1 : 0
+  count = var.precreate_cluster && var.enable_ml_gpu_cluster ? 1 : 0
 
   cluster_name            = "ml_gpu_cluster"
   spark_version           = data.databricks_spark_version.dbk_latest_lts_ml_gpu.id
