@@ -1,5 +1,7 @@
 resource "databricks_permissions" "main_cluster_usage" {
-  cluster_id = databricks_cluster.dbk_proj_cluster.cluster_id
+  count = var.precreate_cluster ? 1 : 0
+
+  cluster_id = databricks_cluster.dbk_proj_cluster[0].cluster_id
 
   access_control {
     group_name       = databricks_group.project_users.display_name
