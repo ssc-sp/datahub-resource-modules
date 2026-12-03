@@ -64,7 +64,7 @@ variable "run_in_devops" {
 }
 
 variable "admin_users" {
-  description = "List of admin user emails"
+  description = "Not used. Admin users are managed by the portal user sync; kept so existing module calls keep working"
   type        = list(any)
   default     = []
 }
