@@ -121,7 +121,7 @@ resource "databricks_grants" "grants_catalog" {
   }
   grant {
     principal  = jsondecode(data.http.get_group_user.response_body).Resources[0].displayName
-    privileges = ["ALL_PRIVILEGES", "USE_CATALOG", "SELECT", "USE_SCHEMA", "MODIFY", "CREATE_TABLE"]
+    privileges = ["USE_CATALOG", "SELECT", "USE_SCHEMA", "MODIFY", "CREATE_TABLE"]
   }
   grant {
     principal  = jsondecode(data.http.get_group_guest.response_body).Resources[0].displayName
