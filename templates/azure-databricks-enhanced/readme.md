@@ -14,7 +14,7 @@ You will need to generate the following variables in a file when copying the tem
 
 | Name                            | Description                                                        | Type        | Default   | Required |
 | ------------------------------- | ------------------------------------------------------------------ | ----------- | --------- | :------: |
-| databricks_admin_users          | The list of user objects with contributor role                     | `list(any)` | see below |    no    |
+| databricks_admin_users          | Not used: admin users are managed by the portal user sync         | `list(any)` | see below |    no    |
 | azure_databricks_enterprise_oid | The object ID of the Azure Databricks Enterprise service principal | `string`    | -         |   yes    |
 
 ### Sample Values
