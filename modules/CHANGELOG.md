@@ -1,5 +1,14 @@
 # Changelog
 
+## [7.2.17](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.16...v7.2.17) (2026-12-09)
+
+
+### Bug Fixes
+
+* databricks key vault policy ([#347](https://github.com/ssc-sp/datahub-resource-modules/issues/347)) ([9507ad5](https://github.com/ssc-sp/datahub-resource-modules/commit/9507ad51797626b8c79dab70f90557c661d7e5ac))
+* let the user sync manage Databricks admin users ([#344](https://github.com/ssc-sp/datahub-resource-modules/issues/344)) ([2794da8](https://github.com/ssc-sp/datahub-resource-modules/commit/2794da87acd94786b5936c53735f1c9e30a96535))
+* remove ALL_PRIVILEGES from Collaborators on the Protected B catalog ([#345](https://github.com/ssc-sp/datahub-resource-modules/issues/345)) ([e405c7c](https://github.com/ssc-sp/datahub-resource-modules/commit/e405c7cd24412d4894548cd5218e9cfd84db09e0))
+
 ## [7.2.16](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.15...v7.2.16) (2026-12-02)
 
 
