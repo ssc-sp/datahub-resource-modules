@@ -97,11 +97,6 @@ variable "project_guest_users" {
   default     = []
 }
 
-variable "azure_databricks_enterprise_oid" {
-  description = "Object ID of enterprise application AzureDatabricks"
-  type        = string
-}
-
 variable "storage_acct_name" {
   description = "Name of the project storage account"
   type        = string

@@ -36,6 +36,10 @@ data "azuread_group" "datahub_admin_group" {
   object_id = var.aad_admin_group_oid
 }
 
+data "azuread_service_principal" "databricks_sp" {
+  display_name = "AzureDatabricks"
+}
+
 locals {
   databricks_name           = lower("${var.resource_prefix}-dbk-${var.project_cd}-${var.environment_name}")
   databricks_rg_name        = lower("${var.resource_prefix}-dbk-${var.project_cd}-${var.environment_name}-rg")

@@ -28,7 +28,6 @@ module "azure_databricks_module" {
   project_guest_users = var.databricks_project_guests
   project_tags        = module.resource_group_module.project_tags
 
-  azure_databricks_enterprise_oid = var.azure_databricks_enterprise_oid
   datahub_ado_sp_oid              = var.datahub_ado_sp_oid
   run_in_devops                   = false
 }
