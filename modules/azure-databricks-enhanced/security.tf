@@ -1,12 +1,3 @@
-resource "azurerm_key_vault_access_policy" "kv_databricks_policy" {
-  key_vault_id = var.key_vault_id
-  tenant_id    = var.az_tenant_id
-  object_id    = var.azure_databricks_enterprise_oid
-
-  key_permissions    = ["List", "Get", "UnwrapKey", "WrapKey"]
-  secret_permissions = ["List", "Get"]
-}
-
 resource "azurerm_key_vault_access_policy" "kv_encryption_set_policy" {
   key_vault_id = var.key_vault_id
   tenant_id    = var.az_tenant_id
@@ -48,7 +39,7 @@ resource "azurerm_databricks_workspace_root_dbfs_customer_managed_key" "datahub_
   workspace_id     = azapi_resource.fsdh_databricks.id
   key_vault_key_id = var.key_vault_cmk_id
 
-  depends_on = [azurerm_key_vault_access_policy.kv_databricks_policy]
+  depends_on = [azurerm_key_vault_access_policy.kv_policy_databricks_proj_cmk]
 }
 
 resource "azurerm_key_vault_access_policy" "kv_policy_databricks_proj_cmk" {
@@ -56,7 +47,8 @@ resource "azurerm_key_vault_access_policy" "kv_policy_databricks_proj_cmk" {
   tenant_id    = var.az_tenant_id
   object_id    = azapi_resource.fsdh_databricks.output.properties.storageAccountIdentity.principalId
 
-  key_permissions = ["Get", "List", "Encrypt", "Decrypt", "Sign", "WrapKey", "UnwrapKey"]
+  key_permissions    = ["Get", "List", "Encrypt", "Decrypt", "Sign", "WrapKey", "UnwrapKey"]
+  secret_permissions = ["List", "Get"]
 }
 
 resource "databricks_token" "terraform_pat" {
