@@ -17,10 +17,6 @@ data "http" "sample_databricks_notebook_sql" {
   request_headers = { Accept = "application/json" }
 }
 
-data "azuread_service_principal" "databricks_sp" {
-  display_name = "AzureDatabricks"
-}
-
 locals {
   databricks_name           = lower("${var.resource_prefix}-dbk-${var.project_cd}-${var.environment_name}")
   databricks_rg_name        = lower("${var.resource_prefix}-dbk-${var.project_cd}-${var.environment_name}-rg")
