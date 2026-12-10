@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.18](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.17...v7.2.18) (2026-12-10)
+
+
+### Bug Fixes
+
+* remove sp lookup for databricks ([#348](https://github.com/ssc-sp/datahub-resource-modules/issues/348)) ([f26add9](https://github.com/ssc-sp/datahub-resource-modules/commit/f26add987e89fcd9e780b2099ddeef9aacefdac4))
+
 ## [7.2.17](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.16...v7.2.17) (2026-12-09)
 
 
