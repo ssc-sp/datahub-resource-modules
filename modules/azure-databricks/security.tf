@@ -1,3 +1,21 @@
+resource "azapi_resource_action" "kv_databricks_policy_action" {
+  type        = "Microsoft.KeyVault/vaults/accessPolicies@2023-07-01"
+  resource_id = "${var.key_vault_id}/accessPolicies/add"
+  method      = "PUT"
+
+  body = {
+    properties = {
+      accessPolicies = [
+        {
+          tenantId    = var.az_tenant_id
+          objectId    = "70e896fc-6a44-4458-99df-f941c0df6cc8" # data.azuread_service_principal.databricks_sp.object_id
+          permissions = { secrets = ["List", "Get"] }
+        }
+      ]
+    }
+  }
+}
+
 resource "databricks_secret_scope" "kv_secret_scope" {
   name = "datahub"
 
