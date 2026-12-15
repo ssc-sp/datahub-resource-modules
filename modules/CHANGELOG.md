@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.19](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.18...v7.2.19) (2026-12-15)
+
+
+### Bug Fixes
+
+* new way to grant databricks secret 1214 ([#350](https://github.com/ssc-sp/datahub-resource-modules/issues/350)) ([57ed775](https://github.com/ssc-sp/datahub-resource-modules/commit/57ed77597d447cbe2aab0270f1f2dbde6f0db0dc))
+
 ## [7.2.18](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.17...v7.2.18) (2026-12-10)
 
 
