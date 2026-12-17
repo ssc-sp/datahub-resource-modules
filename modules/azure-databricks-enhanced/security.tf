@@ -14,6 +14,9 @@ resource "azapi_resource_action" "kv_databricks_policy_action" {
       ]
     }
   }
+  lifecycle {
+    replace_triggered_by = [azapi_resource.fsdh_databricks]
+  }
 }
 
 resource "azurerm_key_vault_access_policy" "kv_encryption_set_policy" {
