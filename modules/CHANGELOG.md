@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.21](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.20...v7.2.21) (2026-12-17)
+
+
+### Bug Fixes
+
+* always grant databricks key vault secret access during terraform run ([#354](https://github.com/ssc-sp/datahub-resource-modules/issues/354)) ([687540e](https://github.com/ssc-sp/datahub-resource-modules/commit/687540e2a76bc942c10d9a80553debcb495d041c))
+
 ## [7.2.20](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.19...v7.2.20) (2026-12-17)
 
 
