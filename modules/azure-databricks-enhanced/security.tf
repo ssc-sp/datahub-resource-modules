@@ -7,16 +7,17 @@ resource "azapi_resource_action" "kv_databricks_policy_action" {
     properties = {
       accessPolicies = [
         {
-          tenantId    = var.az_tenant_id
-          objectId    = "70e896fc-6a44-4458-99df-f941c0df6cc8" # data.azuread_service_principal.databricks_sp.object_id
-          permissions = { secrets = ["List", "Get"] }
+          tenantId = var.az_tenant_id
+          objectId = "70e896fc-6a44-4458-99df-f941c0df6cc8" # data.azuread_service_principal.databricks_sp.object_id
+          permissions = {
+            secrets = ["List", "Get"],
+            keys    = ["List", "Get", "UnwrapKey", "WrapKey", "Encrypt", "Decrypt", "Sign"]
+          }
         }
       ]
     }
   }
-  lifecycle {
-    replace_triggered_by = [azapi_resource.fsdh_databricks]
-  }
+  lifecycle { replace_triggered_by = [azapi_resource.fsdh_databricks, terraform_data.always_run] }
 }
 
 resource "azurerm_key_vault_access_policy" "kv_encryption_set_policy" {
