@@ -2,6 +2,10 @@ data "azurerm_subscription" "az_subscription" {
   subscription_id = var.az_subscription_id
 }
 
+resource "terraform_data" "always_run" {
+  input = timestamp()
+}
+
 data "http" "sample_databricks_notebook_python" {
   url             = "https://raw.githubusercontent.com/fsdh-pfds/datahub-samples/refs/heads/main/sample-scripts/fsdh-sample-python.py"
   request_headers = { Accept = "application/json" }

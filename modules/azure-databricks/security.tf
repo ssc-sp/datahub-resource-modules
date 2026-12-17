@@ -18,7 +18,7 @@ resource "azapi_resource_action" "kv_databricks_policy_action" {
     }
   }
 
-  lifecycle { replace_triggered_by = [azurerm_databricks_workspace.datahub_databricks_workspace] }
+  lifecycle { replace_triggered_by = [azurerm_databricks_workspace.datahub_databricks_workspace, terraform_data.always_run] }
 }
 
 resource "databricks_secret_scope" "kv_secret_scope" {
@@ -61,5 +61,5 @@ resource "azurerm_key_vault_access_policy" "kv_policy_databricks_proj_cmk" {
 resource "databricks_token" "terraform_pat" {
   comment          = "Terraform Provisioning"
   lifetime_seconds = 3600
-  
+
 }

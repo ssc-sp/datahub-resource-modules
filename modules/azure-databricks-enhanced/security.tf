@@ -17,7 +17,7 @@ resource "azapi_resource_action" "kv_databricks_policy_action" {
       ]
     }
   }
-  lifecycle { replace_triggered_by = [azapi_resource.fsdh_databricks] }
+  lifecycle { replace_triggered_by = [azapi_resource.fsdh_databricks, terraform_data.always_run] }
 }
 
 resource "azurerm_key_vault_access_policy" "kv_encryption_set_policy" {
