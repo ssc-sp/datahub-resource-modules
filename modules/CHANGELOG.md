@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.2.20](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.19...v7.2.20) (2026-12-17)
+
+
+### Bug Fixes
+
+* trigger secret permission replacement in kv policy for databricks ([#352](https://github.com/ssc-sp/datahub-resource-modules/issues/352)) ([818d958](https://github.com/ssc-sp/datahub-resource-modules/commit/818d9588266b6721ca67e9a53c133a7a94f6c969))
+
 ## [7.2.19](https://github.com/ssc-sp/datahub-resource-modules/compare/v7.2.18...v7.2.19) (2026-12-15)
 
 
